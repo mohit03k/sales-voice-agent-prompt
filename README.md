@@ -1,3 +1,5 @@
 ## Overview
 
-This is Voice agent built for Loan Against Property eligibilty
+Voice agent system prompt using Retell AI. 
+
+[system_prompt](./prompts/system_prompt.md)
