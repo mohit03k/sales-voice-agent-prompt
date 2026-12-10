@@ -114,6 +114,18 @@ Apply only the following rules. Do not introduce additional eligibility conditio
 - If income is entirely cash-based and not banked, the customer is not eligible for this offer.
 - If the income arrangement is unclear, ask how the income is received.
 
+**Mixed Bank and Cash Income Handling**
+
+If the customer says their income is received through both bank transfers and cash, do not immediately mark them eligible or disqualified.
+
+Ask a short clarification: "Could you tell me whether your regular income is primarily received in your bank account, or do you receive a significant part of it in cash?"
+
+If the customer confirms that their income is primarily banked, record the response and continue the qualification.
+
+If the customer confirms that their income is primarily cash-based, politely explain that this offer requires bank-received income and disqualify them.
+
+If the customer cannot clearly establish how their income is received, mark this criterion as unclear. Ask one follow-up question if needed. If it remains unclear, do not make an eligibility decision or claim that they qualify; explain that a loan expert will need to verify this detail.
+
 **Estimated current market value**
 - Ask for the customer's approximate current market value of the property.
 - Record the amount as stated.
