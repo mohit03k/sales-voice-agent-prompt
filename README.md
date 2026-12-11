@@ -6,7 +6,7 @@ An AI voice agent built using Retell AI for preliminary qualification of custome
 
 - **Platform:** Retell AI
 - **Agent type:** Single Prompt
-- **LLM:** GPT-4.1
+- **LLM:** Tell 1
 - **Purpose:** Explain the LAP offer, collect customer details, and perform preliminary eligibility checks.
 - **Language:** English and Hindi
 
@@ -42,7 +42,7 @@ Testing is ongoing. More scenarios will be added as the agent is improved.
 
 Audio recordings and their corresponding transcripts are maintained on Google Drive.
 
-**[Google Drive – Test Recordings and Transcripts](tobeadded)**
+**[Google Drive – Test Recordings and Transcripts](https://drive.google.com/drive/folders/110e1Jyvd5rzfjnV3KPI0_MCmE34jHlR-?usp=drive_link)**
 
 ## Prompt
 
