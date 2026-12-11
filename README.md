@@ -1,5 +1,55 @@
-## Overview
+# Aangan Capital – LAP Voice Agent
 
-Voice agent system prompt using Retell AI. 
+An AI voice agent built using Retell AI for preliminary qualification of customers interested in a Loan Against Property (LAP) offer from Aangan Capital.
 
-[system_prompt](./prompts/system_prompt.md)
+## Approach
+
+- **Platform:** Retell AI
+- **Agent type:** Single Prompt
+- **LLM:** GPT-4.1
+- **Purpose:** Explain the LAP offer, collect customer details, and perform preliminary eligibility checks.
+- **Language:** English and Hindi
+
+## Project Structure
+
+```text
+.
+├── prompts/
+│   └── system_prompt.md
+├── tests/
+│   ├── scenarios.md
+│   └── edge_cases.md
+├── CHANGELOG.md
+└── README.md
+```
+
+## Testing
+
+The agent has been tested against different customer scenarios, including:
+
+- Normal qualification flow
+- Out-of-order answers
+- Agricultural property disqualification
+- Missing property documents
+- Loan amount exceeding ₹75 lakh
+- Cash-based income
+- Existing loan / balance transfer
+- Busy customer and callback request
+
+Testing is ongoing. More scenarios will be added as the agent is improved.
+
+## Test Recordings
+
+Audio recordings and their corresponding transcripts are maintained on Google Drive.
+
+**[Google Drive – Test Recordings and Transcripts](tobeadded)**
+
+## Prompt
+
+The current system prompt used by the agent is available in [`prompts/system_prompt.md`](prompts/system_prompt.md).
+
+## Notes
+
+This is a prototype built as part of a voice agent design assignment. The agent performs preliminary qualification and does not provide final loan approval or interest rates.
+
+The agent testing is in progress some few scenarios are remaning
