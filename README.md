@@ -38,11 +38,6 @@ The agent has been tested against different customer scenarios, including:
 
 Testing is ongoing. More scenarios will be added as the agent is improved.
 
-## Test Recordings
-
-Audio recordings and their corresponding transcripts are maintained on Google Drive.
-
-**[Google Drive – Test Recordings and Transcripts](https://drive.google.com/drive/folders/110e1Jyvd5rzfjnV3KPI0_MCmE34jHlR-?usp=drive_link)**
 
 ## Prompt
 
