@@ -1,4 +1,4 @@
-# Aangan Capital – LAP Voice Agent
+# LAP Voice Agent
 
 An AI voice agent built using Retell AI for preliminary qualification of customers interested in a Loan Against Property (LAP) offer from Aangan Capital.
 
